@@ -1,1 +1,5 @@
 .workbuddy/
+output/
+ultralytics/
+__pycache__/
+*.pyc
